@@ -1,0 +1,89 @@
+.skills-container {
+  display: flex;
+  flex-direction: row; /* Arrange sections horizontally with wrapping */
+  flex-wrap: wrap; /* Allow wrapping to new rows */
+  justify-content: center; /* Center the groups */
+  gap: 1.5rem; /* Space between sections */
+  padding: 1rem;
+}
+.section-title {
+  flex-basis: 100%; /* Take full width to be on top */
+  text-align: center; /* Center the title text */
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+.section-title span {
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #6a5acd;
+  margin: 10px auto 0 auto;
+  border-radius: 2px;
+}
+/* Each skill group section */
+.skill-group {
+  flex: 1 1 calc(50% - 1.5rem); /* Two per row, accounting for gap */
+  max-width: calc(50% - 1.5rem); /* Ensure max two per row */
+  padding: 1rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #e0e7ff, #f0f4ff);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.skill-group:hover {
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+/* Title of each section */
+.group-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #5c6ac4;
+  text-align: center; /* Center the group title */
+}
+/* Skills container inside each section */
+.skills {
+  display: flex;
+  flex-wrap: wrap; /* wrap if too many skills */
+  gap: 1.5rem;
+  justify-content: center;
+}
+/* Individual skill */
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70px;
+  text-align: center;
+}
+
+.skill img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+.skill img:hover {
+  transform: scale(1.1);
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .skill-group {
+    flex: 1 1 100%; /* Stack vertically on small screens */
+    max-width: 100%;
+  }
+  .skills {
+    justify-content: center;
+  }
+  .skill {
+    width: 60px;
+  }
+  .skill img {
+    width: 36px;
+    height: 36px;
+  }
+}

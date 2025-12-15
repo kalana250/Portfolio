@@ -1,0 +1,55 @@
+<section class="hero-section">
+      <!-- Title Section -->
+      <h2 class="section-title">
+        About Me
+        <span></span>
+      </h2>
+
+      <!-- Main About Content (Text and Image) -->
+      <div class="about-container">
+        <!-- Text Content -->
+        <div class="hero-content">
+          <h3 class="hero-headline">
+            Software Engineer & Full-Stack Developer
+          </h3>
+
+          <p class="hero-tagline">
+            With over {{ experienceYears() }} of experience in software development, I specialize in creating robust,
+            scalable applications using modern technologies. My passion lies in solving complex problems and building
+            user-centric solutions.
+          </p>
+
+          <p class="hero-tagline">
+            I have extensive experience in full-stack development, from crafting intuitive user interfaces to designing
+            efficient backend architectures. I'm constantly learning and adapting to new technologies to deliver
+            cutting-edge solutions.
+          </p>
+
+          <!-- Stats Block -->
+          <div class="about-stats">
+
+            <div class="stat-item">
+              <span class="stat-label">Experience</span>
+              <span class="stat-value">{{ experienceYears() }} Years</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Projects Completed</span>
+              <span class="stat-value">{{ projectsCompleted() }}+</span>
+            </div>
+          </div>
+          <div class="space"></div>
+          <div class="stat-item">
+              <span class="stat-label">Education</span>
+              <span class="stat-value1">Pearson BTEC Higher National Diploma in Computing Software Engineering</span>
+            </div>
+
+          <!-- Hidden buttons as per design image -->
+          <div class="hero-actions"></div>
+        </div>
+
+        <!-- Image Placeholder (Rounded Rectangle with Shadow) -->
+        <div class="hero-image-placeholder">
+          <!-- The profile picture is set using the ::before pseudo-element in CSS -->
+        </div>
+      </div>
+    </section>

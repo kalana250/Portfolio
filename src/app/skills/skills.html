@@ -1,0 +1,15 @@
+<div class="skills-container">
+  <h2 class="section-title">
+    My Skills
+    <span></span>
+  </h2>
+  <div class="skill-group" *ngFor="let group of skillGroups">
+    <h2 class="group-title">{{ group.title }}</h2>
+    <div class="skills">
+      <div class="skill" *ngFor="let skill of group.skills">
+        <img [src]="skill.icon" [alt]="skill.name" />
+        <span>{{ skill.name }}</span>
+      </div>
+    </div>
+  </div>
+</div>

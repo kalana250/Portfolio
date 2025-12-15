@@ -1,0 +1,243 @@
+ .hero-section {
+      display: flex;
+      flex-direction: column; /* Stack Title and Content */
+      align-items: center;
+      padding: 80px 5%;
+      min-height: 80vh;
+      text-align: left;
+      background-color: #ffffff; /* Very light purple/white background */
+      color: #1f2937;
+      overflow: hidden;
+    }
+
+    .about-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      max-width: 1100px;
+      width: 100%;
+      gap: 40px;
+      margin-top: 20px;
+    }
+
+    /* --- Section Title Styling --- */
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #1f2937;
+    }
+
+    .section-title span {
+      /* Underline effect */
+      display: block;
+      width: 80px;
+      height: 4px;
+      background-color: #6a5acd;
+      margin: 10px auto 0 auto;
+      border-radius: 2px;
+    }
+
+    /* --- Content and Image Layout --- */
+    .hero-content {
+      flex: 1.5;
+      max-width: 700px;
+      z-index: 1;
+    }
+
+    /* Subtitle/Role Styling */
+    .hero-headline {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      line-height: 1.2;
+      color: #6a5acd;
+    }
+
+    .hero-tagline {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #7f8fa4;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+
+    .hero-actions {
+      display: none; /* Hide buttons in the about section, as per the image */
+    }
+
+    /* --- Stats Block Styling --- */
+    .about-stats {
+      display: flex;
+      gap: 50px;
+      margin-top: 30px;
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #4b5563;
+      margin-bottom: 5px;
+    }
+
+    .stat-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #6a5acd;
+    }
+
+    .stat-value1 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #6a5acd;
+    }
+
+    .space{
+      height: 20px;
+    }
+
+    /* --- Image Styling (Rounded Rectangle) --- */
+    .hero-image-placeholder {
+      flex-shrink: 0;
+      width: 350px;
+      height: 350px;
+      border-radius: 20px;
+      overflow: hidden;
+
+      /* Styling for the box container (White Card with Shadow) */
+      background-color: #ffffff;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05),
+                  0 0 0 10px rgba(188, 199, 255, 0.1);
+      padding: 15px;
+
+      position: relative;
+    }
+
+    /* Inner profile picture container (This simulates the image being inside a rounded container) */
+    .hero-image-placeholder::before {
+        content: '';
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        border-radius: 10px; /* Rounded corners for the actual picture area */
+        background-image: url('/assets/images/profile-picture1.jpg');
+        background-size: cover;
+        background-position: center;
+        /* The inner white border is created using the background-clip/border trick */
+        border: 4px solid #ffffff;
+        /* The inner purple glow */
+        box-shadow: 0 0 0 8px rgba(188, 199, 255, 0.5);
+    }
+
+
+    /* -------------------------------------------------------------------------- */
+    /* RESPONSIVE STYLES                                                          */
+    /* -------------------------------------------------------------------------- */
+
+    /* Tablet & Smaller Desktops (max-width: 992px) */
+    @media (max-width: 992px) {
+      .hero-section {
+        padding: 60px 5%;
+      }
+
+      .about-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .hero-content {
+        margin-right: 0;
+        max-width: 90%;
+        order: 2; /* Put content after the image on mobile */
+        text-align: center;
+      }
+
+      .hero-headline {
+        font-size: 1.6rem;
+      }
+
+      .hero-tagline {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .section-title {
+        margin-bottom: 30px;
+        font-size: 2rem;
+      }
+
+      .section-title span {
+        margin: 8px auto 0 auto;
+      }
+
+      .hero-image-placeholder {
+        width: 300px;
+        height: 300px;
+        order: 1; /* Put image before content on mobile */
+        margin-bottom: 20px;
+
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05),
+                    0 0 0 8px rgba(188, 199, 255, 0.1);
+      }
+
+      .about-stats {
+        justify-content: center;
+      }
+    }
+
+    /* Mobile Devices (max-width: 576px) */
+    @media (max-width: 576px) {
+      .hero-section {
+        padding: 40px 3%;
+      }
+
+      .hero-content {
+        max-width: 100%;
+      }
+
+      .section-title {
+        font-size: 1.8rem;
+      }
+
+      .hero-headline {
+        font-size: 1.4rem;
+      }
+
+      .hero-image-placeholder {
+        width: 250px;
+        height: 250px;
+        padding: 10px; /* Reduced padding on card */
+
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05),
+                    0 0 0 6px rgba(188, 199, 255, 0.1);
+      }
+
+      /* Scale down the inner image border on mobile */
+      .hero-image-placeholder::before {
+          top: 10px;
+          left: 10px;
+          right: 10px;
+          bottom: 10px;
+          border: 3px solid #ffffff;
+          box-shadow: 0 0 0 6px rgba(188, 199, 255, 0.5);
+      }
+
+      .about-stats {
+        gap: 20px;
+        flex-direction: column;
+      }
+
+      .stat-item {
+        align-items: center;
+      }
+    }

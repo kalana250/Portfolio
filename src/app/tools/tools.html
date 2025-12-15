@@ -1,0 +1,26 @@
+<section class="tools-section" (mousemove)="onMouseMove($event)">
+  <h2 class="section-title">
+    Tools I Use
+    <span></span>
+  </h2>
+  <p class="section-subtitle">The powerful tools and IDEs that help me bring ideas to life</p>
+
+  <div class="tools-grid">
+    @for (tool of tools; track tool.name) {
+      <div class="tool-card"
+           (mouseenter)="onMouseEnter(tool.name)"
+           (mouseleave)="onMouseLeave()">
+        <div class="tool-icon">
+          <img [src]="tool.iconPath" [alt]="tool.name + ' icon'" class="skill-icon-img">
+        </div>
+      </div>
+    }
+  </div>
+
+  <!-- Tooltip -->
+  <div *ngIf="hoveredTool"
+       class="tooltip"
+       [ngStyle]="{ top: mouseY + 'px', left: mouseX + 'px' }">
+    {{ hoveredTool }}
+  </div>
+</section>

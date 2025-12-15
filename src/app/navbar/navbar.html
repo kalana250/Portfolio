@@ -1,0 +1,23 @@
+<nav class="navbar">
+
+  <div class="logo" (click)="reloadPage()">Kalana Heshan</div>
+
+  <button class="hamburger-menu-btn" (click)="toggleMenu()">
+      <span class="material-icons text-white text-3xl" *ngIf="!isMenuOpen()">menu</span>
+      <span class="material-icons text-white text-3xl" *ngIf="isMenuOpen()">close</span>
+  </button>
+
+
+  <div class="navbar-right" [class.menu-open]="isMenuOpen()">
+    <ul class="nav-links">
+      <li><a (click)="scrollTo('home')">Home</a></li>
+      <li><a (click)="scrollTo('about')">About</a></li>
+      <li><a (click)="scrollTo('gallery')">Tools</a></li>
+      <li><a (click)="scrollTo('services')">Skills</a></li>
+      <li><a (click)="scrollTo('packages')">Services</a></li>
+      <li><a (click)="scrollTo('reviews')">Projects</a></li>
+      <li><a (click)="scrollTo('contact')">Contact</a></li>
+    </ul>
+  </div>
+
+</nav>

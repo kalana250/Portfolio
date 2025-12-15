@@ -1,0 +1,209 @@
+.navbar{
+    width: 100%;
+    align-items: center;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Added a subtle shadow */
+    position: fixed; /* Keep it at the top when scrolling */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 1.7rem;
+    font-weight: bold;
+    align-self: center;
+    color: #6366F1;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 5%;
+}
+
+.logo:hover{
+    font-size: 1.71rem;
+}
+
+.navbar-right {
+  /* On desktop, it is a flex row */
+  display: flex;
+  align-items: center;
+  margin-right: 5%;
+
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: regular;
+    padding: 8px 16px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    background: #fff;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    background: linear-gradient(180deg, rgba(138, 43, 226, 0.12) 0%, rgba(0, 255, 255, 0.12) 100%);
+    color: #6366F1;
+    box-shadow: #444 0px 1px 2px;
+}
+
+.nav-links a.active {
+    background-color: linear-gradient(180deg, rgba(138, 43, 226, 0.12) 0%, rgba(0, 255, 255, 0.12) 100%);
+    color: #6366F1;
+    border-color: #6366F1;
+}
+
+.menu-toggle {
+    display: none; /* Hidden by default on desktop */
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger-menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+    color: #444;
+    transition: transform 0.3s ease;
+    font-size: 1.5rem;
+    padding: 0;
+}
+
+.hamburger-menu-btn:hover {
+    transform: scale(1.1);
+}
+
+.hamburger-menu-btn .material-icons {
+  line-height: 1;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-wrap: nowrap;
+        align-items: center;
+        padding: 0.75rem 1rem;
+    }
+    .navbar-right {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        left: 0;
+        display: block; /* Reverting to 'block' for simplicity */
+        width: 100%;
+        /* Removed justify-content: center; */
+        align-items: flex-start;
+        padding: 0;
+        border-top: none;
+        margin-top: 0;
+        z-index: 999;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+    }
+    .hamburger-menu-btn {
+        display: block;
+        order: 2;
+        margin-right: 10%;
+    }
+    .navbar-right.menu-open {
+        max-height: 500px;
+        padding-top: 10px;
+    }
+
+    /* Link styling when stacked */
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        padding: 0 10px 10px 10px;
+        margin-left: 35%;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        text-align: center;
+        width: 30%;
+        font-size: 1rem;
+        padding: 10px 16px;
+        background: linear-gradient(180deg, #CDB7FF 0%, #B3FFFF 100%);
+;
+    }
+}
+
+/* Mobile Large */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    .navbar-right {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #fff;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .navbar-right.menu-open {
+        display: flex;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        margin-left: 0;
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: left;
+    }
+    .nav-links a {
+        display: block;
+        width: 30%;
+        margin: 5px auto;
+    }
+}
+
+
+/* Mobile Medium */
+@media (max-width: 425px) {
+    .logo {
+        font-size: 1.5rem;
+    }
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+}
+
+/* Mobile Small */
+@media (max-width: 375px) {
+    .logo {
+        font-size: 1.3rem;
+    }
+    .nav-links a {
+        font-size: 0.8rem;
+        padding: 6px 8px;
+    }
+}
+
+
+
+

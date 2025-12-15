@@ -1,0 +1,106 @@
+.services-section {
+      padding: 4rem 1rem;
+      text-align: center;
+      background: linear-gradient(135deg, #F9FAFB 0%, #F3F4F6 70.71%);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 0.5rem;
+    }
+
+    .title-underline {
+      width: 50px;
+      height: 4px;
+      background-color: #a855f7;
+      margin: 0 auto 1rem auto;
+      border-radius: 2px;
+    }
+
+    .subtitle {
+      font-size: 1.125rem;
+      color: #6b7280;
+      margin-bottom: 3rem;
+    }
+
+    .services-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      flex: 1 1 300px;
+      max-width: 350px;
+      padding: 1.5rem;
+      background-color: #ffffff;
+      border-radius: 1rem;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      text-align: left;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(188, 199, 255, 0.4);
+    }
+
+    .icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #ffffff;
+    }
+
+    .web-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    .desktop-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    .mobile-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    .frontend-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    .backend-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    .uiux-icon {
+      background: linear-gradient(135deg, #06B6D4 0%, #6366F1 70.71%);
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #1f2937;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #6b7280;
+    }
+
+    @media (max-width: 768px) {
+      .service-card {
+        max-width: 100%;
+      }
+    }

@@ -1,0 +1,60 @@
+<section class="contact-section">
+  <div class="container">
+
+    <div class="heading">
+      <h2>Contact Me</h2>
+      <span></span>
+      <p>Let's discuss your next project and bring your ideas to life</p>
+    </div>
+
+    <div class="content-wrapper">
+
+      <!-- LEFT SIDE CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+
+        <!-- Email -->
+          <a class="info-item" href="mailto:heshankalana168@gmail.com" target="_blank">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <p>heshankalana168@gmail.com</p>
+          </a>
+
+          <!-- WhatsApp (or call) -->
+          <a class="info-item" href="https://wa.me/94766758900" target="_blank">
+            <div class="icon"><i class="fas fa-phone"></i></div>
+            <p>+94 766758900</p>
+          </a>
+
+
+        <div class="info-item">
+          <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+          <a>Horana, Sri Lanka</a>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/kalana-heshan" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/kalana250" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://dev.to/kalana250" target="_blank"><i class="fa-brands fa-dev"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE FORM -->
+      <form class="contact-form" [formGroup]="contactForm" (ngSubmit)="sendMessage()">
+
+        <input type="text" formControlName="name" placeholder="Your Name">
+        <input type="email" formControlName="email" placeholder="Your Email">
+        <textarea rows="6" formControlName="message" placeholder="Your Message"></textarea>
+
+        <button type="submit" [disabled]="sending">
+          {{ sending ? 'Sending...' : 'Send Message' }}
+        </button>
+
+        <p class="success" *ngIf="success">{{ success }}</p>
+        <p class="error" *ngIf="error">{{ error }}</p>
+
+      </form>
+
+    </div>
+  </div>
+</section>

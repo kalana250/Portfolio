@@ -1,0 +1,402 @@
+/* src/app/hero/hero.component.css */
+
+.hero-section {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: calc(100vh - 60px); /* Full viewport height minus navbar height */
+
+  padding: 40px 5%; /* Responsive padding */
+
+  text-align: left; /* Default text alignment */
+
+
+
+  /* Gradient background from your design */
+
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 35.36%, rgba(6, 182, 212, 0.1) 70.71%);
+
+  color: #1f2937; /* Default text color */
+
+  overflow: hidden; /* Hide any overflowing elements */
+
+
+
+}
+
+
+
+.hero-content {
+
+  flex: 1; /* Takes up available space */
+
+  max-width: 600px; /* Limit content width */
+
+  margin-right: 50px; /* Space between text and image */
+
+  z-index: 1; /* Ensure text is above any background elements */
+
+}
+
+
+
+.hero-headline {
+
+  font-size: 3.5rem; /* Large headline */
+
+  font-weight: 700;
+
+  margin-bottom: 15px;
+
+  line-height: 1.2;
+
+}
+
+
+
+.hero-headline span {
+
+  /* Gradient color for the name "Kalana" */
+
+  background: linear-gradient(90deg, #6a5acd, #4169e1);
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+
+  color: transparent; /* Fallback */
+
+}
+
+
+
+.hero-tagline {
+
+  font-size: 1.15rem;
+
+  line-height: 1.6;
+
+  color: #4b5563;
+
+  margin-bottom: 30px;
+
+  max-width: 500px; /* Keep tagline concise */
+
+}
+
+
+
+.hero-actions {
+
+  display: flex;
+
+  gap: 15px; /* Space between buttons */
+
+  flex-wrap: wrap; /* Allow buttons to wrap on small screens */
+
+}
+
+
+
+/* --- Button Styling --- */
+
+.btn {
+
+  padding: 12px 25px;
+
+  border-radius: 8px;
+
+  font-size: 1rem;
+
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  text-decoration: none; /* Ensure no underline if you switch to <a> */
+
+  display: inline-block; /* For consistent padding */
+
+  white-space: nowrap; /* Prevent button text from wrapping */
+
+  border-radius: 10cap;
+
+}
+
+
+
+.btn-primary {
+
+  background: linear-gradient(90deg, #6a5acd, #4169e1); /* Purple-blue gradient */
+
+  color: #ffffff;
+
+  border: 1px solid transparent; /* Transparent border for primary */
+
+}
+
+
+
+.btn-primary:hover {
+
+  transform: translateY(-2px); /* Slight lift effect */
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+
+
+.btn-secondary {
+
+  background-color: transparent;
+
+  color: #6a5acd; /* Purple color */
+
+  border: 1px solid #6a5acd; /* Purple border */
+
+}
+
+
+
+.btn-secondary:hover {
+
+  background-color: rgba(106, 90, 205, 0.1); /* Light purple background on hover */
+
+  color: #4169e1; /* Darker blue on hover */
+
+  border-color: #4169e1;
+
+}
+
+
+
+/* --- Image Placeholder --- */
+
+.hero-image-placeholder {
+
+  flex-shrink: 0; /* Don't shrink the image */
+
+  width: 300px; /* Fixed width */
+
+  height: 300px; /* Fixed height */
+
+  border-radius: 50%; /* Make it a perfect circle */
+
+
+
+  /* UPDATED STYLING TO MATCH IMAGE */
+
+  border: 4px solid #ffffff; /* Thinner white inner border around the image */
+
+  box-shadow: 0 0 0 10px rgba(188, 199, 255, 0.4), /* Outer purple-blue ring/shadow */
+
+              0 0 0 12px rgba(188, 199, 255, 0.2); /* Even lighter, wider glow for subtle blur */
+
+  background-color: #e0e0f7; /* Subtle light blue/grey background for the placeholder */
+
+
+
+  /* Original image settings retained */
+
+  display: flex; /* For centering content if you add an actual image */
+
+  justify-content: center;
+
+  align-items: center;
+
+  background-image: url('/assets/images/profile-picture.jpg');
+
+  background-size: cover;
+
+  background-position: center;
+
+}
+
+
+/* -------------------------------------------------------------------------- */
+
+/* RESPONSIVE STYLES                                                          */
+
+/* -------------------------------------------------------------------------- */
+
+
+
+/* Tablet & Smaller Desktops (max-width: 992px) */
+
+@media (max-width: 992px) {
+
+  .hero-section {
+
+    flex-direction: column; /* Stack content and image vertically */
+
+    text-align: center; /* Center text content */
+
+    padding: 60px 5%; /* More vertical padding when stacked */
+
+  }
+
+
+
+  .hero-content {
+
+    margin-right: 0; /* Remove right margin */
+
+    margin-bottom: 40px; /* Space between content and image */
+
+    max-width: 100%; /* Allow content to take full width */
+
+  }
+
+
+
+  .hero-headline {
+
+    font-size: 2.8rem;
+
+  }
+
+
+
+  .hero-tagline {
+
+    font-size: 1rem;
+
+    max-width: 80%; /* Keep tagline readable */
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+  }
+
+
+
+  .hero-actions {
+
+    justify-content: center; /* Center buttons */
+
+  }
+
+
+
+  .hero-image-placeholder {
+
+    width: 250px;
+
+    height: 250px;
+
+    /* UPDATED RESPONSIVE STYLING */
+
+    border-width: 3px;
+
+    box-shadow: 0 0 0 8px rgba(188, 199, 255, 0.4),
+
+                0 0 0 10px rgba(188, 199, 255, 0.2);
+
+  }
+
+}
+
+
+
+/* Mobile Devices (max-width: 576px) */
+
+@media (max-width: 576px) {
+
+  .hero-section {
+
+    padding: 40px 3%; /* Reduced padding for small screens */
+
+  }
+
+
+
+  .hero-headline {
+
+    font-size: 2.2rem;
+
+    margin-bottom: 10px;
+
+  }
+
+
+
+  .hero-tagline {
+
+    font-size: 0.95rem;
+
+    margin-bottom: 25px;
+
+    max-width: 90%;
+
+  }
+
+
+
+  .hero-actions {
+
+    flex-direction: column; /* Stack buttons vertically */
+
+    gap: 10px;
+
+    width: 30%;
+
+    margin-left: 35%;
+
+  }
+
+
+
+  .btn {
+
+    width: 100%; /* Full width buttons */
+
+    padding: 10px 20px;
+
+    font-size: 0.9rem;
+
+  }
+
+
+
+  .hero-image-placeholder {
+
+    width: 200px;
+
+    height: 200px;
+
+    /* UPDATED RESPONSIVE STYLING */
+
+    border-width: 3px;
+
+    box-shadow: 0 0 0 6px rgba(188, 199, 255, 0.4),
+
+                0 0 0 8px rgba(188, 199, 255, 0.2);
+
+    margin-top: 20px; /* Space from stacked content */
+
+  }
+
+
+}
+
+@media (max-width: 425px) {
+
+  .btn-secondary {
+
+    width: 120px; /* Full width buttons */
+
+    justify-items: center;
+
+}
+
+}
+

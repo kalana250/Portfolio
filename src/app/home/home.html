@@ -1,0 +1,17 @@
+<!-- src/app/hero/hero.component.html --><section class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-headline">
+      {{ headline }} <span>{{ name }}</span>
+    </h1>
+    <p class="hero-tagline">{{ tagline }}</p>
+
+    <div class="hero-actions">
+      <button class="btn btn-primary" (click)="openCV()">Hire Me</button>
+      <button class="btn btn-secondary" (click)="scrollTo('reviews')">View My Work</button>
+    </div>
+  </div>
+
+
+  <div class="hero-image-placeholder"> </div>
+
+</section>
