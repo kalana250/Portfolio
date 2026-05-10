@@ -390,13 +390,25 @@
 
 @media (max-width: 425px) {
 
+  .hero-section{
+
+    display: flex;
+
+    justify-content: center;
+  }
+
   .btn-secondary {
 
-    width: 120px; /* Full width buttons */
+    width: 30vw;
 
-    justify-items: center;
+    display: flex;
 
+    justify-content: center; /* horizontal center */
+
+    align-items: center;     /* vertical center */
+
+    text-align: center;      /* text alignment */
+  }
 }
 
-}
 

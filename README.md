@@ -1,59 +1,128 @@
-# Portfolio
+# Kalana Heshan Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.8.
+Personal portfolio website for Kalana Heshan, built with Angular. The site presents profile information, tools, technical skills, services, recent projects, downloadable CV, and a contact form.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Responsive single-page portfolio layout
+- Smooth navigation between Home, About, Tools, Skills, Services, Projects, and Contact sections
+- Downloadable CV from `src/assets/doc/cv.pdf`
+- Project showcase with GitHub links
+- Contact form powered by Web3Forms
+- Angular SSR-ready build configuration
+- Font Awesome icons and skill/tool icons from skillicons.dev
 
-```bash
-ng serve
-```
+## Tech Stack
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 20
+- TypeScript
+- Angular Reactive Forms
+- Angular SSR
+- Express
+- Font Awesome
+- CSS
 
-## Code scaffolding
+## Getting Started
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Prerequisites
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Install Node.js and npm, then install the Angular CLI if you do not already have it:
 
 ```bash
-ng build
+npm install -g @angular/cli
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Installation
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Install project dependencies:
 
 ```bash
-ng test
+npm install
 ```
 
-## Running end-to-end tests
+### Development Server
 
-For end-to-end (e2e) testing, run:
+Start the local development server:
 
 ```bash
-ng e2e
+npm start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Open `http://localhost:4200/` in your browser. The app reloads automatically when source files change.
 
-## Additional Resources
+## Available Scripts
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+npm start
+```
+
+Runs the Angular development server.
+
+```bash
+npm run build
+```
+
+Builds the application for production.
+
+```bash
+npm run watch
+```
+
+Builds the application in development mode and watches for changes.
+
+```bash
+npm test
+```
+
+Runs unit tests with Karma and Jasmine.
+
+```bash
+npm run serve:ssr:portfolio
+```
+
+Serves the built SSR application from `dist/portfolio/server/server.mjs`.
+
+## Project Structure
+
+```text
+src/
+  app/
+    about-me/          About section
+    contact/           Contact details and contact form
+    footer/            Footer component
+    home/              Hero section and CV action
+    latest-project/    Project showcase
+    my-service/        Services section
+    navbar/            Navigation menu
+    skills/            Technical skills
+    tools/             Development tools
+  assets/
+    doc/               CV document
+    images/            Portfolio and project images
+  index.html
+  styles.css
+```
+
+## Customization
+
+- Update hero text in `src/app/home/home.ts`.
+- Replace the CV at `src/assets/doc/cv.pdf`.
+- Edit skills in `src/app/skills/skills.ts`.
+- Edit tools in `src/app/tools/tools.ts`.
+- Update services in `src/app/my-service/my-service.html`.
+- Update projects in `src/app/latest-project/latest-project.html`.
+- Update contact details and form behavior in `src/app/contact/contact.html` and `src/app/contact/contact.ts`.
+
+## Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+The build output is generated in the `dist/portfolio/` directory.
+
+## License
+
+This project is private and intended for personal portfolio use.
